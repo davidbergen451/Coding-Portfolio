@@ -1,0 +1,21 @@
+# Python virtual environments & cache
+.venv/
+.venv313/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Java compiled files
+*.class
+*.jar
+
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+
+# R & IDE temporary files
+.Rhistory
+.vscode/
+.idea/
