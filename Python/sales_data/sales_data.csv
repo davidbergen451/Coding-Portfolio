@@ -19,3 +19,15 @@ OrderID,Date,Product,Region,Quantity,UnitPrice
 1018,2026-05-22,Mouse,Ontario,12,35
 1019,2026-06-03,Laptop,Quebec,1,950
 1020,2026-06-17,Monitor,Ontario,4,240
+1021,2026-06-24,Headset,Alberta,5,110
+1022,2026-07-02,Laptop,Ontario,3,950
+1023,2026-07-09,Headset,Quebec,7,110
+1024,2026-07-15,Keyboard,Alberta,,75
+1025,2026-07-21,Monitor,Ontario,4,240
+1026,2026-07-28,Mouse,Quebec,11,35
+1027,2026-08-04,Laptop,Alberta,2,N/A
+1028,2026-08-10,Headset,Ontario,6,110
+1029,2026-08-14,Laptop,Quebec,3,950
+1030,2026-08-19,Monitor,,5,240
+1031,2026-08-23,Keyboard,Ontario,9,75
+1032,2026-08-29,Mouse,Alberta,14,35
