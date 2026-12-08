@@ -1,41 +1,19 @@
 # Web Projects
 
-Two small static sites, polished up for hosting on GitHub Pages.
+A collection of interactive front-end web applications built with HTML, CSS, and vanilla JavaScript.
 
-- **`/chess`** — a site for learning chess: rules, pieces, special moves, media recommendations, and a link out to play a real game on Chess.com.
-- **`/piano`** — a site for learning piano chords: an open page for each major chord (C through B), each showing the notes, a little theory, and fingering.
-- **`index.html`** at the root — a small landing page linking to both.
+**Explore all projects live:** [davidbergen451.github.io/Coding-Portfolio/web-projects/](https://github.io)
 
-## Running it locally
+## Sites Included
 
-No build step, no dependencies. Just open the files in a browser, or serve the folder with any static server, e.g.:
+### 1. [Data & API Dashboard](https://github.io)
+- Fetches live weather metrics (temperature, wind speed, and timestamp) across global cities using the **Open-Meteo REST API**.
+- Parses raw CSV order records in JavaScript and plots monthly sales revenue on an interactive **HTML5 Canvas** bar chart.
 
-```bash
-python3 -m http.server 8000
-```
+### 2. [Chess Web App](https://github.io)
+- Multi-page educational chess site covering piece movement, game rules, and famous historical matches.
+- Includes dedicated pages for learning fundamentals, exploring media, and playing on an interactive board layout.
 
-then visit `http://localhost:8000`.
-
-## Publishing on GitHub Pages
-
-1. Push this folder to a GitHub repository (root of the repo = root of this folder).
-2. In the repo, go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to "Deploy from a branch," pick your default branch, and folder `/ (root)`.
-4. Save. GitHub will give you a URL like `https://<your-username>.github.io/<repo-name>/`.
-5. From there: `.../chess/` for the chess site and `.../piano/` for the piano site.
-
-## Structure
-
-```
-.
-├── index.html
-├── chess/
-│   ├── index.html, learn.html, media.html, play.html, source.html, dont-click.html
-│   ├── style.css
-│   └── assets/
-├── piano/
-│   ├── index.html, dont-click.html
-│   ├── chords/  (c.html … b.html)
-│   ├── style.css, script.js
-│   └── assets/
-```
+### 3. [Piano Chords Guide](https://github.io)
+- Interactive reference guide for major piano chords (**A** through **G**) with visual keyboard diagrams.
+- Features responsive navigation and individual chord breakdown pages for quick practice.

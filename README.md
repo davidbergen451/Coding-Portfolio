@@ -1,15 +1,17 @@
 # Coding Portfolio
 
-Hi, I'm **David Bergen** — a developer building practical applications, interactive web tools, and data analysis scripts across multiple programming languages.
+Hi, I'm **David Bergen** — a developer building interactive web applications, data analysis tools, and software projects across JavaScript, Python, and Java.
+
+**Live Web Portfolio:** [davidbergen451.github.io/Coding-Portfolio/web-projects/](https://github.io)
 
 ## Projects
 
-| Project | Description | Languages & Tools |
-| :--- | :--- | :--- |
-| **[Data & API Dashboard](./web-projects/dashboard/)** | Fetches live city weather from the Open-Meteo API and renders an interactive sales revenue chart from CSV data. | HTML, CSS, JavaScript (Fetch API, Canvas) |
-| **[Chess Web App](./web-projects/chess/)** | Interactive multi-page site covering chess rules, notable matches, and online play. | HTML, CSS |
-| **[Piano Chords Guide](./web-projects/piano/)** | Visual chord reference with key-by-key diagrams and interactive menu navigation. | HTML, CSS, JavaScript |
-| **[David's Adventure](./Python/David's_Adventure%20(Choose%20your%20path%20Game)/)** | Text-based choose-your-path adventure game with branching storylines. | Python |
-| **[Sales Data Analysis](./Python/sales_data/)** | Script that parses and summarizes regional product sales from CSV records. | Python, CSV |
-| **[Student Management System](./Java/StudentManagementSystem.java)** | Console application for managing student records and academic data. | Java |
-| **[Fibonacci Project](./Java/FibonacciProject.java)** | Program generating and analyzing Fibonacci number sequences. | Java |
+| Project | Description | Live Demo & Code | Languages & Tools |
+| :--- | :--- | :--- | :--- |
+| **Data & API Dashboard** | Fetches real-time city weather from the Open-Meteo API and renders an interactive monthly sales revenue chart from CSV data. | [Live Demo](https://github.io) · [Code](./web-projects/dashboard/) | HTML, CSS, JavaScript (Fetch API, Canvas) |
+| **Chess Web App** | Multi-page chess hub featuring interactive rule guides, classic match highlights, and playable board views. | [Live Demo](https://github.io) · [Code](./web-projects/chess/) | HTML, CSS |
+| **Piano Chords Guide** | Interactive chord reference displaying key-by-key piano diagrams for all major chords with responsive navigation. | [Live Demo](https://github.io) · [Code](./web-projects/piano/) | HTML, CSS, JavaScript |
+| **David's Adventure** | Text-based choose-your-path adventure game with branching storylines and player choices. | [Code](./Python/David's_Adventure%20(Choose%20your%20path%20Game)/) | Python |
+| **Sales Data Analysis** | Data-cleaning pipeline that validates CSV records, logs malformed rows, summarizes regional/product revenue, and exports a monthly bar chart. | [Code](./Python/sales_data/) | Python, CSV, Matplotlib |
+| **Student Management System** | Console application for creating, updating, and organizing student records and academic data. | [Code](./Java/StudentManagementSystem.java) | Java |
+| **Fibonacci Project** | Program generating and analyzing Fibonacci number sequences. | [Code](./Java/FibonacciProject.java) | Java |
