@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Dashboard | API & Sales Chart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Data & API Dashboard</h1>
+      <p class="subtitle">JavaScript Fetch API + CSV Charting</p>
+    </div>
+    <a href="../index.html">&larr; Back to Web Projects</a>
+  </header>
+
+  <main class="grid">
+    <!-- Section 1: Public API Fetch -->
+    <section class="card">
+      <h2>Live Weather (Open-Meteo API)</h2>
+      <p class="description">
+        Fetches real-time weather without needing an API key.
+      </p>
+      <div class="controls">
+        <select id="citySelect">
+          <option value="43.5448,-80.2482">Guelph, ON</option>
+          <option value="43.6532,-79.3832">Toronto, ON</option>
+          <option value="40.7128,-74.0060">New York, NY</option>
+          <option value="51.5074,-0.1278">London, UK</option>
+          <option value="35.6762,139.6503">Tokyo, JP</option>
+        </select>
+        <button id="refreshBtn">Refresh</button>
+      </div>
+      <div id="weatherOutput" class="weather-box">Loading weather data...</div>
+    </section>
+
+    <!-- Section 2: Sales CSV Visualization -->
+    <section class="card">
+      <h2>Sales Data Breakdown</h2>
+      <p class="description">
+        Parsed directly from CSV data and rendered on HTML5 Canvas.
+      </p>
+      <canvas id="salesChart" width="440" height="260"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

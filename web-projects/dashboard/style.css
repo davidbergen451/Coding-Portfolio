@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+:root {
+  --bg: #17140f;
+  --card: #221d18;
+  --inner: #1b1713;
+  --text: #f3ead9;
+  --muted: #b8b0a0;
+  --lede: #cfc6b3;
+  --accent: #cda434;
+  --border: rgba(243, 234, 217, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+header {
+  max-width: 960px;
+  margin: 0 auto 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.25rem;
+}
+
+h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(24px, 4vw, 34px);
+  margin: 0 0 0.25rem 0;
+}
+
+.subtitle {
+  color: var(--lede);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: 6px;
+}
+
+h2 {
+  font-family: 'Fraunces', serif;
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  font-size: 1.35rem;
+}
+
+.description {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+select, button {
+  padding: 0.55rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--inner);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: border-color 0.15s ease;
+}
+
+button:hover, select:hover {
+  border-color: var(--accent);
+}
+
+.weather-box {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  padding: 1rem 1.1rem;
+  background: var(--inner);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  background: var(--inner);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: block;
+}
+
+.error {
+  color: #e06c6c;
+}
